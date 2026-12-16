@@ -1,5 +1,7 @@
 # hl-zip (`hlz`)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A lossless parallel compression library and CLI written in **H**.
 
 `hlz` combines reversible block pre-filters, multi-level LZ77 with repeat offsets, and a 4-way interleaved tANS entropy coder in a CRC-32-verified container (`HLZ1`).
