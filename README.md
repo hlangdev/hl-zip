@@ -7,7 +7,7 @@ A lossless parallel compression library and CLI written in **H**.
 `hlz` combines reversible block pre-filters, multi-level LZ77 with repeat offsets, and a 4-way interleaved tANS entropy coder in a CRC-32-verified container (`HLZ1`).
 
 > [!NOTE]
-> **Developer's Note:** AI was used throughout this project for coding/development.
+> **Developer's Note:** AI was used throughout development of this project.
 
 ## Features
 
