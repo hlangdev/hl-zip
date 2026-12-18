@@ -2,7 +2,7 @@
 
 This directory contains [compare.sh](compare.sh), a CLI comparison harness for checking `hlz` round-trip size and wall-clock speed against local system tools (`zstd`, `gzip`, `bzip2`, `xz`).
 
-For the full **H** benchmark library, built-in corpus generators, adaptive multi-iteration timing, and recorded comparison tables, see **[buntatoes/hl-zbench](https://github.com/buntatoes/hl-zbench)**.
+For the full **H** benchmark library, built-in corpus generators, adaptive multi-iteration timing, and recorded comparison tables, see **[hlangdev/hl-zbench](https://github.com/hlangdev/hl-zbench)**.
 
 ## Measurement Modes
 
