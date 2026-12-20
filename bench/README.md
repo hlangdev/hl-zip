@@ -26,7 +26,7 @@ Compression behavior varies by input structure, so benchmarks evaluate four dist
 
 - **CPU cores & threads (`-T`):** Because `HLZ1` frames split payloads into independent `1 MiB`–`2 MiB` blocks, multi-block files scale across worker threads until memory bandwidth or storage throughput saturates. Small inputs (`< 1–2 MiB`) occupy only one block and depend strictly on single-core IPC/clock.
 - **CPU cache:** Each 4-way tANS decode table uses `2048 * 4` bytes (`8 KiB`), fitting inside a core's L1 data cache during decompression. Level `-1` uses a `128 KiB` hash table to stay warm inside L2 cache, while `-6`..`-9` stress larger L2/L3 cache capacity during backward DP search.
-- **Storage speed:** Multi-core `hlz -d` can sustain `> 5 GB/s` in memory on modern desktop CPUs, meaning Gen4/Gen5 NVMe drives prevent storage bottlenecks during uncached large-file decompression, while `-9` / `--ultra` compression stays CPU-bound regardless of drive speed.
+- **Storage speed:** Multi-core in-memory `hlz -d` can outpace slower storage devices, so NVMe drives help avoid I/O bottlenecks on uncached large-file decompression. Level `-9` / `--ultra` compression remains CPU-bound regardless of drive speed.
 
 ## Running `compare.sh`
 

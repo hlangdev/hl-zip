@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+- Added `man/man3/hl-zip.3` and installed it during `make install` (`6957456`).
+- Updated documentation and manual page links to `hlangdev/hl-zip` and `hlangdev/hl-zbench` (`1db4da4`).
+
 ## 0.1.0
 
 - Initial MIT-licensed release of `hl-zip` (`hlz` CLI and H library).

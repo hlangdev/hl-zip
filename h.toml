@@ -1,5 +1,6 @@
 [package]
 name = "hlz"
 version = "0.1.0"
+license = "MIT"
 entry = "src/main.hln"
 opt = 3
