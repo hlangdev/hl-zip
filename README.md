@@ -2,6 +2,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> **Archived:** This is the older standalone `hl-zip` repository (`v0.1.0`) and is no longer maintained. Active development moved to [`hl_zip` in `hlangdev/hllibs`](https://github.com/hlangdev/hllibs/tree/main/hl_zip).
+
 A lossless parallel compression library and CLI written in **H**.
 
 `hlz` combines reversible block pre-filters, multi-level LZ77 with repeat offsets, and a 4-way interleaved tANS entropy coder in a CRC-32-verified container (`HLZ1`).
